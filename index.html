@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pl-PL">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" type="text/css" href="styl.css">
+  <title>Gra w kostki</title>
+</head>
+
+<body>
+
+  <div class="game-container">
+    <header>
+      <h1>Gra w kostki</h1>
+    </header>
+
+    <section id="gra">
+      <div id="gracz" class="card">
+        <h2 class="card-title">Gracz</h2>
+        <div class="score-badge" id="player-score">0</div>
+        <div class="score-label">Punkty</div>
+
+        <div class="progress-container">
+          <div id="player-progress" class="progress-bar" style="width: 0%;"></div>
+        </div>
+
+        <div class="dice-box">
+          <img src="1.png" class="dice-img" id="player-dice" alt="Kostka">
+        </div>
+      </div>
+
+      <div id="komputer" class="card">
+        <h2 class="card-title">Komputer</h2>
+        <div class="score-badge" id="cpu-score">0</div>
+        <div class="score-label">Punkty</div>
+
+        <div class="progress-container">
+          <div id="cpu-progress" class="progress-bar" style="width: 0%;"></div>
+        </div>
+
+        <div class="dice-box">
+          <img src="1.png" class="dice-img" id="cpu-dice" alt="Kostka">
+        </div>
+      </div>
+    </section>
+
+    <div class="controls">
+      <button class="btn-roll" id="btn-roll" onclick="rzucKostkami()">Rzuć kostką</button>
+      <div id="komunikat">Cel: 100 punktów</div>
+    </div>
+  </div>
+
+  <div class="overlay" id="win-overlay">
+    <div class="modal-content">
+      <h2 class="modal-title" id="win-title">Koniec gry</h2>
+      <p class="modal-desc" id="win-desc">Podsumowanie punktów.</p>
+      <button class="btn-reset" onclick="zresetujGre()">Zagraj ponownie</button>
+    </div>
+  </div>
+
+  <script src="skrypt.js"></script>
+</body>
+
+</html>
